@@ -1,0 +1,15 @@
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment variables (Just in case you added Watsonx keys earlier!)
+.env
+
+# Chroma Vector Database 
+chroma_db/
+
+# Ignore Jupyter Notebooks
+*.ipynb
